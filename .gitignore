@@ -1,0 +1,6 @@
+.DS_Store
+*.zip
+*.pkl
+**/cache_yahoo/
+.ipynb_checkpoints/
+__pycache__/

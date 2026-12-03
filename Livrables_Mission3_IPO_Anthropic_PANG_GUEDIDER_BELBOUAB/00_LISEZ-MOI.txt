@@ -1,0 +1,25 @@
+MISSION 3 – INTRODUCTION EN BOURSE D'ANTHROPIC (ANT)
+Mastère 2 Data & IA – Projet d'analyse sectorielle prédictive – NEXA Digital School
+Équipe : Gwanael PANG, Mehdi GUEDIDER, Moufdi BELBOUAB
+
+Exercice pédagogique : ni conseil en investissement, ni recommandation d'achat ou de vente.
+
+LIVRABLES (section 6 du dossier de mission)
+01_Fiche_de_cadrage.pdf ............ Lettre de mission complétée (annexe A), 1 page
+02_Notebook_et_donnees/
+     Mission3_IPO_Anthropic.ipynb .. Notebook commenté : cadrage, données et nettoyage, exploration,
+                                     modélisation, évaluation, conclusions
+     Mission3_IPO_Anthropic.html ... Export HTML du notebook exécuté
+     prediction_ANT_figee*.json .... Prédictions horodatées, figées avant le premier échange
+     data/, scripts/, raw/ ......... Données et scripts de collecte (reproductibilité)
+     Mission3_IPO_Anthropic_donnees.xlsx  Toutes les tables, avec un onglet DICTIONNAIRE
+     README.md ..................... Sources, mise à jour, points de vigilance
+03_Journal_des_decisions.csv ....... Journal des décisions de nettoyage (aussi dans le notebook, section 2.3)
+04_Support_de_restitution.pdf ...... 10 slides, sans code, chaque slide titrée par son message
+05_Note_de_recommandations.pdf ..... 3 recommandations constat → action → indicateur, limites incluses, 1 page
+06_Annexe_IA_generative.pdf ........ Outils utilisés et usages
+
+RÉEXÉCUTER LE NOTEBOOK
+Ouvrir le dossier 02_Notebook_et_donnees, installer les librairies (première cellule du notebook),
+puis Restart & Run All. Les fichiers de prédiction figée ne sont jamais écrasés.
+Mise à jour des cours : python scripts/01_cours_et_macro.py, depuis le dossier 02_Notebook_et_donnees.

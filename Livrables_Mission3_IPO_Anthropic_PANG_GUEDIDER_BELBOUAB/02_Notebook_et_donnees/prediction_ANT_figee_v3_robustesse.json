@@ -1,0 +1,20 @@
+{
+  "horodatage_utc": "2026-11-19T14:45:13+00:00",
+  "avant_premier_echange": true,
+  "modele": "Forêt aléatoire",
+  "variantes": {
+    "Base (v1)": {
+      "auc_test": 0.6928,
+      "proba_ant": 0.5488
+    },
+    "Secteur inconnu = manquant": {
+      "auc_test": 0.6743,
+      "proba_ant": 0.5718
+    },
+    "+ taux à 10 ans": {
+      "auc_test": 0.7045,
+      "proba_ant": 0.5446
+    }
+  },
+  "empreinte_sha256": "a862e822d9054003eb4e7571195e14159107d9cda9c15949224332c53b555874"
+}

@@ -1,0 +1,49 @@
+rubrique,indicateur,valeur,unite,source
+identite,emetteur,"Anthropic, PBC",,SEC EDGAR – S-1/A n°3 du 17/11/2026 (accession 0001628280-26-074338)
+identite,forme_juridique,"Public benefit corporation (Delaware), constituée en janvier 2021",,SEC EDGAR – S-1/A n°3 du 17/11/2026 (accession 0001628280-26-074338)
+identite,cik_sec,2130357,,SEC EDGAR
+identite,marche_symbole,Nasdaq Global Select Market – ANT,,SEC EDGAR – S-1/A n°3 du 17/11/2026 (accession 0001628280-26-074338)
+identite,chefs_de_file,Goldman Sachs & Co. LLC ; Morgan Stanley & Co. LLC,,"Communiqué Anthropic « Anthropic prices initial public offering », 18/11/2026"
+calendrier,depot_confidentiel_drs,2026-06-01,date,SEC EDGAR
+calendrier,s1_public,2026-10-26,date,SEC EDGAR
+calendrier,s1a_fourchette_de_prix,2026-11-10,date,SEC EDGAR (S-1/A n°2)
+calendrier,enregistrement_effectif_et_prix,2026-11-18,date,"Communiqué Anthropic « Anthropic prices initial public offering », 18/11/2026"
+calendrier,premier_jour_de_cotation,2026-11-19,date,"Communiqué Anthropic « Anthropic prices initial public offering », 18/11/2026"
+calendrier,reglement_livraison,2026-11-20,date,"Communiqué Anthropic « Anthropic prices initial public offering », 18/11/2026"
+calendrier,fin_lockup_180j_estimee,2027-05-17,date (calcul : prospectus du 18/11/2026 + 180 j ; à confirmer au prospectus définitif),SEC EDGAR – S-1/A n°3 du 17/11/2026 (accession 0001628280-26-074338)
+calendrier,fin_lockup_365j_estimee,2027-11-18,"date (calcul : 18/11/2026 + 365 j ; fondateurs et porteurs > 0,5 %)",SEC EDGAR – S-1/A n°3 du 17/11/2026 (accession 0001628280-26-074338)
+offre,fourchette_basse_usd,70.0,$/action,SEC EDGAR – S-1/A n°3 du 17/11/2026 (accession 0001628280-26-074338)
+offre,fourchette_haute_usd,78.0,$/action,SEC EDGAR – S-1/A n°3 du 17/11/2026 (accession 0001628280-26-074338)
+offre,prix_offre_usd,83.0,$/action,"Communiqué Anthropic « Anthropic prices initial public offering », 18/11/2026"
+offre,revision_prix_vs_milieu_fourchette,0.1216,ratio (83/74 - 1),calcul
+offre,actions_offertes_initial,825000000,actions,SEC EDGAR – S-1/A n°3 du 17/11/2026 (accession 0001628280-26-074338)
+offre,actions_offertes_final,980000000,actions,"Communiqué Anthropic « Anthropic prices initial public offering », 18/11/2026"
+offre,dont_actions_nouvelles_emetteur,956351354,actions,"Communiqué Anthropic « Anthropic prices initial public offering », 18/11/2026"
+offre,dont_actions_cedees_actionnaires,23648646,actions,"Communiqué Anthropic « Anthropic prices initial public offering », 18/11/2026"
+offre,option_surallocation_greenshoe,147000000,actions,"Communiqué Anthropic « Anthropic prices initial public offering », 18/11/2026"
+offre,montant_brut_offre_publique_musd,81340.0,M$ (980 M × 83 $),calcul
+offre,placement_prive_concomitant_musd,26000,"M$ (Google, NVIDIA, AMD, Broadcom, Micron, Microsoft, TSMC)",SEC EDGAR – S-1/A n°3 du 17/11/2026 (accession 0001628280-26-074338)
+offre,actions_classe_a_post_offre_hyp_74usd,7427991791,"actions (hypothèse S-1 à 74 $, avant relèvement)",SEC EDGAR – S-1/A n°3 du 17/11/2026 (accession 0001628280-26-074338)
+offre,actions_toutes_classes_post_offre_hyp_74usd,13086672593,actions (hypothèse S-1 à 74 $),SEC EDGAR – S-1/A n°3 du 17/11/2026 (accession 0001628280-26-074338)
+offre,actions_toutes_classes_post_offre_estim_83usd,13203574257,"actions (estimation : +155 M nouvelles, placement privé recalculé à 83 $)",calcul
+offre,capitalisation_au_prix_offre_musd_estim,1095897,"M$ (actions en circulation, hors dilution)",calcul
+offre,capitalisation_diluee_presse_musd,1500000,"M$ (environ, entièrement diluée)","CNBC, 18/11/2026"
+offre,derniere_valorisation_privee_musd,965000,"M$ (Series H, mai 2026)",Dossier de mission / presse
+offre,actions_sous_lockup,15500000000,"actions (environ, équivalent classe A)",SEC EDGAR – S-1/A n°3 du 17/11/2026 (accession 0001628280-26-074338)
+offre,actions_liberables_avant_180j,3700000000,actions (environ),SEC EDGAR – S-1/A n°3 du 17/11/2026 (accession 0001628280-26-074338)
+gouvernance,droits_de_vote_classe_f_fondateurs,0.501,part des voix,SEC EDGAR – S-1/A n°3 du 17/11/2026 (accession 0001628280-26-074338)
+gouvernance,societe_controlee_nasdaq,oui,,SEC EDGAR – S-1/A n°3 du 17/11/2026 (accession 0001628280-26-074338)
+gouvernance,part_capital_amazon,0.147,part du capital post-offre,SEC EDGAR – S-1/A n°3 du 17/11/2026 (accession 0001628280-26-074338)
+gouvernance,part_capital_google,0.137,part du capital post-offre,SEC EDGAR – S-1/A n°3 du 17/11/2026 (accession 0001628280-26-074338)
+financier,ca_9m_2026_musd,33242,M$,SEC EDGAR – S-1/A n°3 du 17/11/2026 (accession 0001628280-26-074338)
+financier,ca_9m_2025_musd,2545,M$,SEC EDGAR – S-1/A n°3 du 17/11/2026 (accession 0001628280-26-074338)
+financier,ca_ttm_t3_2026_musd,35282,M$ (T4 2025 à T3 2026),calcul
+financier,ca_s1_2026_musd,16286,M$,calcul
+financier,ca_run_rate_fin_octobre_2026_musd,81000,"M$ (environ, annualisé)",S-1/A n°2 via CNBC
+financier,resultat_operationnel_9m_2026_musd,-1260,M$,SEC EDGAR – S-1/A n°3 du 17/11/2026 (accession 0001628280-26-074338)
+financier,resultat_net_9m_2026_musd,-104039,M$ (dont -94 324 de variation de juste valeur),SEC EDGAR – S-1/A n°3 du 17/11/2026 (accession 0001628280-26-074338)
+financier,tresorerie_30_09_2026_musd,131845,M$,SEC EDGAR – S-1/A n°3 du 17/11/2026 (accession 0001628280-26-074338)
+financier,tresorerie_pro_forma_ajustee_musd,212684,M$ (hypothèse 74 $),SEC EDGAR – S-1/A n°3 du 17/11/2026 (accession 0001628280-26-074338)
+financier,clients_plus_100k_ttm,11900,clients (> 11 900 au 30/09/2026),SEC EDGAR – S-1/A n°3 du 17/11/2026 (accession 0001628280-26-074338)
+multiples,capi_sur_ca_ttm,31.1,x (capitalisation estimée / CA TTM),calcul
+multiples,capi_sur_ca_run_rate,13.5,x (capitalisation estimée / run-rate octobre),calcul

@@ -1,0 +1,15 @@
+{
+  "horodatage_utc": "2026-11-19T13:52:00+00:00",
+  "avant_premier_echange": true,
+  "modele": "Forêt aléatoire",
+  "seuil": 0.36,
+  "proba_hausse_sup_20pct": 0.6764,
+  "proba_par_modele": {
+    "Régression logistique": 0.6773,
+    "Forêt aléatoire": 0.6764,
+    "Gradient boosting": 0.5732
+  },
+  "ndx_skew_60j": -1.2785,
+  "ndx_kurt_60j": 4.4902,
+  "empreinte_sha256": "e52429c43bb1721aac1f6e26dbc533843b485f9dfe13dcd0276014f1ec6565c7"
+}

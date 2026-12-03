@@ -1,0 +1,35 @@
+{
+  "horodatage_utc": "2026-11-19T11:05:47+00:00",
+  "avant_premier_echange": true,
+  "modele_retenu": "Forêt aléatoire",
+  "seuil": 0.36,
+  "proba_hausse_sup_20pct": 0.5488,
+  "signal": "hausse > 20 % attendue",
+  "proba_par_modele": {
+    "Régression logistique": 0.6251,
+    "Forêt aléatoire": 0.5488,
+    "Gradient boosting": 0.5479,
+    "Modèle naïf": 0.3966
+  },
+  "rendement_predit_par_modele": {
+    "Médiane (référence)": 0.1068,
+    "Régression Ridge": 0.3363,
+    "Forêt aléatoire": 0.2519,
+    "Gradient boosting": 0.2529
+  },
+  "variables_ANT": {
+    "log_montant": 25.121904,
+    "log_prix": 4.418841,
+    "tech": 1.0,
+    "vc": 1.0,
+    "double_classe": 1.0,
+    "internet": 0.0,
+    "log_age": 1.791759,
+    "vix_veille": 24.559999,
+    "ndx_rdt_60j_avant": -0.071654,
+    "ndx_rdt_20j_avant": -0.090746,
+    "nb_ipo_3m_precedents": 27.0
+  },
+  "auc_test_modele_retenu": 0.6928,
+  "empreinte_sha256": "bfb24768a811b2a93ea40af2d5ec7a78f16ebcad8d766ae6448158754edf310f"
+}

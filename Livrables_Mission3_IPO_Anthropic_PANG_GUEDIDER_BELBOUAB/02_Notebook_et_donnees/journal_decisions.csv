@@ -1,0 +1,9 @@
+problème constaté,règle appliquée,décision,justification métier,lignes avant,lignes après
+"SPAC, fonds, unités dans le calendrier","Nom ou symbole de véhicule (acquisition, trust, unités…)",Exclues,Une SPAC n'a pas d'activité : son 1er jour ne dit rien d'une IPO opérationnelle comme ANT,4821,3201
+"Cotations directes (Spotify, Coinbase, Palantir…)",Liste de J. Ritter (Direct-Listings.pdf),Exclues,"Le « prix » est un prix de référence, pas un prix d'offre : le rendement du 1er jour n'a pas de sens",3201,3154
+Prix d'offre inférieur à 5 $,prix_offre < 5,Exclues,"Convention académique (Ritter) : micro-capitalisations très spéculatives, sans rapport avec ANT",3154,2774
+Cours absent de Yahoo ou symbole réattribué,statut_cours différent de « ok »,Exclues et signalées,Pas de cours fiable pour calculer la cible. Limite : biais du survivant (les échecs disparaissent),2774,1200
+Rendements du 1er jour aberrants,rdt_1er_jour > +500 % ou < −90 % après correction des splits,Exclues,"Erreurs de cours résiduelles (regroupements d'actions mal corrigés), 8 cas",1200,1192
+Cible manquante,rdt_1er_jour vide,Exclues,"Pas de cible, pas d'apprentissage",1192,1189
+Cours Yahoo ajustés des splits,Produit des ratios de splits postérieurs au 1er jour,Cours « désajustés » (script 02b),"Le prix d'offre n'est jamais ajusté : sans correction, la cible est fausse",1189,1189
+"Variables Ritter (VC, âge, double classe, Internet) absentes pour 2026",Base Ritter arrêtée à fin 2025,"Imputation par la médiane + indicateur de valeur manquante, dans le pipeline","Garder les IPO récentes, les plus proches d'ANT ; la médiane est calculée sur l'entraînement seulement",1189,1189
